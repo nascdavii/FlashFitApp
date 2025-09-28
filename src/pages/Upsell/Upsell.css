@@ -1,0 +1,82 @@
+.upsell-page {
+  min-height: 100vh;
+  background: #F9F5E7;
+  padding: 0 16px 120px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.upsell-container {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.upsell-content {
+  background: white;
+  border-radius: 20px;
+  padding: 48px 32px;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  position: relative;
+}
+
+.upsell-icon {
+  color: #E97451;
+  margin-bottom: 24px;
+  display: flex;
+  justify-content: center;
+}
+
+.upsell-title {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #E97451;
+  margin-bottom: 20px;
+  line-height: 1.2;
+}
+
+.upsell-text {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 32px;
+}
+
+.coming-soon-badge {
+  display: inline-block;
+  background: linear-gradient(135deg, #E97451, #d6633d);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+@media (max-width: 480px) {
+  .upsell-content {
+    padding: 36px 24px;
+  }
+  
+  .upsell-title {
+    font-size: 1.75rem;
+  }
+  
+  .upsell-text {
+    font-size: 1rem;
+  }
+}
